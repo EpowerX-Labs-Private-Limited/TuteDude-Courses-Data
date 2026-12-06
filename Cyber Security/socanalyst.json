@@ -1,0 +1,486 @@
+{
+  "success": true,
+  "message": "Course content retrieved successfully",
+  "data": {
+    "_id": "6ac3af3d770fecac61dbcbdf",
+    "courseName": "SOC Analyst",
+    "slug": "socanalyst",
+    "category": "Cyber Security",
+    "tpFolderId": "8UG3CuxUEqb",
+    "s3BackupPlay": false,
+    "isAutomated": true,
+    "aiEvaluationEnabled": true,
+    "hasOldCourse": false,
+    "liveMentorshipEnabled": true,
+    "chatWithMentorEnabled": true,
+    "content": [
+      {
+        "type": "section",
+        "name": "Cybersecurity and SOC Foundations",
+        "lectures": [
+          {
+            "type": "lecture",
+            "name": "(Introduction to me & the Course)",
+            "lectureId": "6ac3af3d770fecac61dbcbe1",
+            "lectureLength": "00:16:57",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/BcD4JXfey26/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Introduction to the Security Operations Center",
+            "lectureId": "6ac3af3d770fecac61dbcbe2",
+            "lectureLength": "00:39:32",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/8Excye5xMUU/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "SOC Simulator (Intro to Phishing)",
+            "lectureId": "6ac3af3d770fecac61dbcbe3",
+            "lectureLength": "00:20:14",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/9REBnsgZ9Fs/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Hacking Life Cycle & Cyber Kill Chain",
+            "lectureId": "6ac3af3d770fecac61dbcbe4",
+            "lectureLength": "00:32:09",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/4TSSeDDXQQg/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "CIA Triad & Github Case Stude",
+            "lectureId": "6ac3af3d770fecac61dbcbe5",
+            "lectureLength": "00:16:07",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/4t4d28jY3jT/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Information gathering & OSINT",
+            "lectureId": "6ac3af3d770fecac61dbcbe6",
+            "lectureLength": "00:22:21",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/3xs2xrBQCmj/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Defence-in-depth",
+            "lectureId": "6ac3af3d770fecac61dbcbe7",
+            "lectureLength": "00:20:32",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/6XaubRMrPCc/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Zero Trust Architecture & POLP",
+            "lectureId": "6ac3af3d770fecac61dbcbe8",
+            "lectureLength": "00:06:51",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/5gpgTQBDCre/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Elements & Principles of Information Security",
+            "lectureId": "6ac3af3d770fecac61dbcbe9",
+            "lectureLength": "00:26:53",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/AbJjtb8GGrm/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Data Security Types & Strategy",
+            "lectureId": "6ac3af3d770fecac61dbcbea",
+            "lectureLength": "00:19:13",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/36JQEzzSkKu/video.m3u8"
+          }
+        ]
+      },
+      {
+        "type": "assignment",
+        "name": "Assignment 0 - Connect to the Target",
+        "assignmentId": "6af1bc72ad21028c0db50eb9",
+        "assignmentLink": "https://drive.google.com/file/d/1IpRD794kx4UOt0LqNXo491q_9v4azX0C/view"
+      },
+      {
+        "type": "assignment",
+        "name": "Assignment 1 - OSINT Recon Report",
+        "assignmentId": "6af1bc7fad21028c0db50ebe",
+        "assignmentLink": "https://drive.google.com/file/d/1aNqRQqdsH79a58UEHrdjzNHR-JIVSF37/view"
+      },
+      {
+        "type": "assignment",
+        "name": "Assignment 2 - MITRE ATT&CK Mapping",
+        "assignmentId": "6af1bc88ad21028c0db50ec3",
+        "assignmentLink": "https://drive.google.com/file/d/1G7G9-LK-tx0o8RV5uBoZlmH9s-GAcdkR/view"
+      },
+      {
+        "type": "section",
+        "name": "SOC Operations and Building Your SOC Lab",
+        "lectures": [
+          {
+            "type": "lecture",
+            "name": "Setting Up Your Lab: Virtual Machines and Tools",
+            "lectureId": "6ac3af3d770fecac61dbcbec",
+            "lectureLength": "00:39:04",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/3MURnYasm3e/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "SOC & Its Key Functions",
+            "lectureId": "6ac3af3d770fecac61dbcbed",
+            "lectureLength": "00:19:43",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/5jsZEsBcN5j/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "A Day in the Life of a SOC Analyst",
+            "lectureId": "6ac3af3d770fecac61dbcbee",
+            "lectureLength": "00:24:12",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/xTz7fh6S2cF/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Events, Alerts, and Incidents: Triage and Response Basics",
+            "lectureId": "6ac3af3d770fecac61dbcbef",
+            "lectureLength": "00:10:41",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/6ctxGcAmjqM/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "SOC Tools and Technologies - Part 1",
+            "lectureId": "6ac3af3d770fecac61dbcbf0",
+            "lectureLength": "00:25:22",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/SsNyTqgDdur/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "SOC Tools and Technologies - Part 2",
+            "lectureId": "6ac3af3d770fecac61dbcbf1",
+            "lectureLength": "00:34:04",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/74xyGetQxG8/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Deploying Wazuh and Connecting Windows and Linux Agents",
+            "lectureId": "6ac3af3d770fecac61dbcbf2",
+            "lectureLength": "00:36:57",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/4QRbRNaBD3P/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Integrating Suricata Alerts with Wazuh",
+            "lectureId": "6ac3af3d770fecac61dbcbf3",
+            "lectureLength": "00:30:24",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/6HZXBPG2UpQ/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Integrating Sysmon with Wazuh",
+            "lectureId": "6ac3af3d770fecac61dbcbf4",
+            "lectureLength": "00:24:03",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/8rsghYUH6jq/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Configuring FIM (File Integrity Monitoring) in Wazuh",
+            "lectureId": "6ac3af3d770fecac61dbcbf5",
+            "lectureLength": "00:14:52",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/AYSgShGER2g/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Integrating Wazuh with Jira for Alert Ticketing",
+            "lectureId": "6ac3af3d770fecac61dbcbf6",
+            "lectureLength": "00:26:51",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/4SFGtPyTSDg/video.m3u8"
+          }
+        ]
+      },
+      {
+        "type": "assignment",
+        "name": "Assignment 3 - Alert Triage Prioritisation",
+        "assignmentId": "6af1bc95ad21028c0db50ec8",
+        "assignmentLink": "https://drive.google.com/file/d/1F7ogRA6UGo4E42wOqewv7NYNqu1SfZWl/view"
+      },
+      {
+        "type": "assignment",
+        "name": "Assignment 4 - Wazuh Detection Engineering",
+        "assignmentId": "6af1bc9cad21028c0db50ecd",
+        "assignmentLink": "https://drive.google.com/file/d/1k1hrip4Nnz8bE1oevGBm91rOgBlH0800/view"
+      },
+      {
+        "type": "assignment",
+        "name": "Assignment 6 - Alert to Ticket Workflow",
+        "assignmentId": "6af1bca5ad21028c0db50ed2",
+        "assignmentLink": "https://drive.google.com/file/d/10UifPFxANTGk8xP1TQuLVCl3EKhMCBHF/view"
+      },
+      {
+        "type": "section",
+        "name": "Log Analysis and SIEM Investigations",
+        "lectures": [
+          {
+            "type": "lecture",
+            "name": "Understanding Security Logs: Syslog, Windows, and Linux",
+            "lectureId": "6ac3af3d770fecac61dbcbf8",
+            "lectureLength": "00:59:32",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/6YYYSNBSxQy/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Recognizing Attack Signatures Through Log Analysis",
+            "lectureId": "6ac3af3d770fecac61dbcbf9",
+            "lectureLength": "01:02:07",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/Ah6dfsM3267/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Investigating a Ransomware Attack with Splunk",
+            "lectureId": "6ac3af3d770fecac61dbcbfa",
+            "lectureLength": "00:53:41",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/5cH5jmqKZjZ/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Investigating an APT Intrusion with Splunk",
+            "lectureId": "6ac3af3d770fecac61dbcbfb",
+            "lectureLength": "01:13:35",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/5MSX5tahUGM/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Investigating a Brute-Force Attack with the ELK Stack",
+            "lectureId": "6ac3af3d770fecac61dbcbfc",
+            "lectureLength": "00:49:50",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/3xefxYKtSGP/video.m3u8"
+          }
+        ]
+      },
+      {
+        "type": "assignment",
+        "name": "Assignment 7 - Log Parsing and SPL Basics",
+        "assignmentId": "6af1bcb3ad21028c0db50ed7",
+        "assignmentLink": "https://drive.google.com/file/d/14_66s-xCwkehs9x9qxSXizb8KuDxamlB/view"
+      },
+      {
+        "type": "assignment",
+        "name": "Assignment 8 - Independent Splunk Investigation",
+        "assignmentId": "6af1bcbaad21028c0db50edc",
+        "assignmentLink": "https://drive.google.com/file/d/1aGNzYl243t6Ri2Aegb_rABK5BqSNSfXt/view"
+      },
+      {
+        "type": "section",
+        "name": "Network Traffic Analysis and PCAP Investigations",
+        "lectures": [
+          {
+            "type": "lecture",
+            "name": "Wireshark - Underdstanding Network Protocols",
+            "lectureId": "6ac3af3d770fecac61dbcbfe",
+            "lectureLength": "00:42:12",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/55DzumHa2b7/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Wireshark - PCAP Investigation",
+            "lectureId": "6ac3af3d770fecac61dbcbff",
+            "lectureLength": "00:30:07",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/5RbuatdYkAq/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Network Minor - PCAP Investigation",
+            "lectureId": "6ac3af3d770fecac61dbcc00",
+            "lectureLength": "00:09:02",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/8ArBPnfgNjQ/video.m3u8"
+          }
+        ]
+      },
+      {
+        "type": "assignment",
+        "name": "Assignment 5 - PCAP Analysis",
+        "assignmentId": "6af1bcc3ad21028c0db50ee1",
+        "assignmentLink": "https://drive.google.com/file/d/1_ckKdUnUsIa4rjB_jF0iGEcHGcN-WhdE/view"
+      },
+      {
+        "type": "section",
+        "name": "Phishing Investigation and Email Security",
+        "lectures": [
+          {
+            "type": "lecture",
+            "name": "Phishing Attack Types and Techniques",
+            "lectureId": "6ac3af3d770fecac61dbcc02",
+            "lectureLength": "00:59:21",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/8XkZ8dE9PKQ/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Email Forensics Fundamentals",
+            "lectureId": "6ac3af3d770fecac61dbcc03",
+            "lectureLength": "00:39:13",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/8asNFdJgSJ7/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Email Analysis Methodology",
+            "lectureId": "6ac3af3d770fecac61dbcc04",
+            "lectureLength": "00:47:20",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/7BdqKbpYhEk/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Reactive and Proactive Phishing Defense",
+            "lectureId": "6ac3af3d770fecac61dbcc05",
+            "lectureLength": "00:16:45",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/6jETNz7CBGg/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Lab Exercise - Phishing Analysis 1",
+            "lectureId": "6ac3af3d770fecac61dbcc06",
+            "lectureLength": "00:21:03",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/4Q8DcbH9FEz/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Lab Exercise - Phishing Analysis 2",
+            "lectureId": "6ac3af3d770fecac61dbcc07",
+            "lectureLength": "00:22:16",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/37s4tXpT52Z/video.m3u8"
+          }
+        ]
+      },
+      {
+        "type": "assignment",
+        "name": "Assignment 9 - Header and Artifact Analysis",
+        "assignmentId": "6af1bcccad21028c0db50ee6",
+        "assignmentLink": "https://drive.google.com/file/d/17LC5CQZ-BNByWDFgTF1I5pgP0DNrn1xw/view"
+      },
+      {
+        "type": "assignment",
+        "name": "Assignment 10 - Phishing Analysis Capstone",
+        "assignmentId": "6af1bcd5ad21028c0db50eeb",
+        "assignmentLink": "https://drive.google.com/file/d/1s5zg5TfXLchN0XlAwLtD4Rb48LkmtlYl/view"
+      },
+      {
+        "type": "section",
+        "name": "Digital Forensics and Incident Response",
+        "lectures": [
+          {
+            "type": "lecture",
+            "name": "Introduction to DFIR (Digital Forensics and Incident Response)",
+            "lectureId": "6ac3af3d770fecac61dbcc09",
+            "lectureLength": "01:12:34",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/9y69HTcp4GS/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Acquiring Digital Evidence: Volatile and Non-Volatile Data",
+            "lectureId": "6ac3af3d770fecac61dbcc0a",
+            "lectureLength": "00:15:34",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/AGjzkp4fnr8/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Live Analysis - Incident Investigation on a Linux Server",
+            "lectureId": "6ac3af3d770fecac61dbcc0b",
+            "lectureLength": "01:03:42",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/Ba6GRdkCpbf/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Live Analysis - Incident Investigation on a Windows Server",
+            "lectureId": "6ac3af3d770fecac61dbcc0c",
+            "lectureLength": "01:00:24",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/5NrRE4kB5dY/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Memory Forensics with Volatility",
+            "lectureId": "6ac3af3d770fecac61dbcc0d",
+            "lectureLength": "00:38:59",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/B8jP4GXXyY8/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Investigating Ransomware Through Memory Analysis",
+            "lectureId": "6ac3af3d770fecac61dbcc0e",
+            "lectureLength": "00:33:16",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/5C47QEdDJH9/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Disk Forensics with Autopsy",
+            "lectureId": "6ac3af3d770fecac61dbcc0f",
+            "lectureLength": "01:03:12",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/6aJRuTnj6Tq/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Investigating an Insider Threat with FTK Imager",
+            "lectureId": "6ac3af3d770fecac61dbcc10",
+            "lectureLength": "00:28:17",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/ZnxXUKtmkpe/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Incident Case Study: Tailscale C2 and Container Escape",
+            "lectureId": "6ac3af3d770fecac61dbcc11",
+            "lectureLength": "00:45:12",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/6THMQE9tYzN/video.m3u8"
+          }
+        ]
+      },
+      {
+        "type": "assignment",
+        "name": "Assignment 11 - Memory Forensics with Volatility",
+        "assignmentId": "6af1bcddad21028c0db50ef0",
+        "assignmentLink": "https://drive.google.com/file/d/1h6xpzpdaszwEMWE5JTBgBwICzQFOLuPB/view"
+      },
+      {
+        "type": "assignment",
+        "name": "Assignment 12 - Disk Forensics (Insider Threat)",
+        "assignmentId": "6af1bce5ad21028c0db50ef5",
+        "assignmentLink": "https://drive.google.com/file/d/1qCxk4HBhelbpgZ3iXUq1JP6Fh24QbHOw/view"
+      },
+      {
+        "type": "section",
+        "name": "SOC Capstone Projects and Career Preparation",
+        "lectures": [
+          {
+            "type": "lecture",
+            "name": "SOC Capstone Projects",
+            "lectureId": "6ac3af3d770fecac61dbcc13",
+            "lectureLength": "00:43:33",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/Ad7usaStRyA/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "Building your Portfolio Website",
+            "lectureId": "6ac3af3d770fecac61dbcc14",
+            "lectureLength": "00:20:44",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/C8gRFdueDA6/video.m3u8"
+          },
+          {
+            "type": "lecture",
+            "name": "The Professional Toolkit Resume, Linkedin, Conferences & CTFs",
+            "lectureId": "6ac3af3d770fecac61dbcc15",
+            "lectureLength": "00:43:22",
+            "videoUrl": "https://d44tj0kek3n57.cloudfront.net/transcoded/78mb5m8dna3/video.m3u8"
+          }
+        ]
+      }
+    ],
+    "liveMentorship": [
+      {
+        "_id": "6ad60dde770d9f2c1cf2243b",
+        "mentor": "Abhishek",
+        "start": 21,
+        "end": 23.5,
+        "chatStart": 0,
+        "chatEnd": 23.5,
+        "time": "9:00 PM - 11:30 PM",
+        "url": "https://campus.tutedude.com/commonspace?room=db1",
+        "isAvailable": true,
+        "availableDays": [1, 2, 3, 4, 5, 6],
+        "role": "senior"
+      }
+    ],
+    "resource": [],
+    "notes": []
+  },
+  "fromCache": false
+}
