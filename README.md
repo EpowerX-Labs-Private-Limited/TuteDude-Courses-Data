@@ -1,31 +1,68 @@
-# TuteDude-Courses-Data
+# TuteDude Courses Data API
 
-This repository contains the structured JSON data for all TuteDude courses, automatically hosted and served via GitHub Pages.
+Structured JSON catalog and curriculum endpoints for TuteDude courses, served via `https://skills.shortify.cc.cd`.
 
-## API Documentation
+## Base URL
 
-You can fetch the course data directly using our public API endpoints (served via GitHub Pages).
+```text
+[https://skills.shortify.cc.cd](https://skills.shortify.cc.cd)
 
-### Base URL
-`https://epowerx-labs-private-limited.github.io/TuteDude-Courses-Data/`
 
-### 1. All Courses Listing
-Fetch a summary of all available courses, their IDs, pricing, and active status.
-- **Endpoint:** [`/courses.json`](https://epowerx-labs-private-limited.github.io/TuteDude-Courses-Data/courses.json)
-- **Method:** `GET`
+All endpoints below are publicly accessible over `HTTPS` and return UTF-8 encoded `JSON`.
 
-### 2. Specific Course Content
-Fetch the complete curriculum, lecture URLs, mentor assignments, and other rich metadata for a specific course.
-- **Endpoint:** `/{folderName}/{course_slug}.json`
-- **Method:** `GET`
-- **Example:** [`/DSA/dsawithjava.json`](https://epowerx-labs-private-limited.github.io/TuteDude-Courses-Data/DSA/dsawithjava.json)
+## API Reference
 
-> **Note:** The `folderName` refers to the category folder the course belongs to (e.g., `AI & ML`, `Design`, `Software Development`, etc.). Make sure to URL-encode the folder name in your requests (e.g., `AI%20%26%20ML`).
+### 1. All Courses Catalog
 
----
+Retrieve a summary list of all available courses, including course IDs, pricing metadata, active status, and asset references.
 
-## Data Schema
-- **HLS Video Transition:** The legacy `tpStreamId` video IDs have been migrated to absolute HLS video paths (`videoUrl`).
-- **Standardized Formatting:** All JSON files are strictly pretty-printed (4 spaces) and synchronized with frontend metadata requirements.
-- **Lecture Length Standardization:** `lectureLength` values are formatted to a standard `HH:MM:SS` layout for seamless cross-platform rendering.
-- **Course Images:** `courses.json` dynamically assigns a `courseimage` asset path to each course.
+* **Endpoint:** `GET https://skills.shortify.cc.cd/courses.json`
+* **Method:** `GET`
+* **Example Request:**
+```bash
+curl -X GET "[https://skills.shortify.cc.cd/courses.json](https://skills.shortify.cc.cd/courses.json)"
+
+```
+
+
+
+### 2. Specific Course Curriculum & Metadata
+
+Retrieve the full course payload, including syllabus modules, lecture URLs, mentor assignments, and lecture durations.
+
+* **Endpoint:** `GET https://skills.shortify.cc.cd/{folderName}/{course_slug}.json`
+* **Method:** `GET`
+* **Path Parameters:**
+* `folderName` — URL-encoded category folder name (e.g., `AI%20%26%20ML`, `Data%20Science%20%26%20Analytics`, `Software%20Development`).
+* `course_slug` — Lowercase course identifier (e.g., `dsawithjava`, `machinelearning`, `nextjs`).
+
+
+* **Example Request:**
+```bash
+curl -X GET "[https://skills.shortify.cc.cd/DSA/dsawithjava.json](https://skills.shortify.cc.cd/DSA/dsawithjava.json)"
+
+```
+
+
+
+## Category Folders
+
+| Category Folder | URL-Encoded Path | Sample Endpoint |
+| --- | --- | --- |
+| `AI & ML` | `AI%20%26%20ML` | `/AI%20%26%20ML/machinelearning.json` |
+| `Cyber Security` | `Cyber%20Security` | `/Cyber%20Security/cybersecurity.json` |
+| `DSA` | `DSA` | `/DSA/dsawithjava.json` |
+| `Data Science & Analytics` | `Data%20Science%20%26%20Analytics` | `/Data%20Science%20%26%20Analytics/sql.json` |
+| `Design` | `Design` | `/Design/uiux.json` |
+| `DevOps & Cloud` | `DevOps%20%26%20Cloud` | `/DevOps%20%26%20Cloud/devops.json` |
+| `Finance` | `Finance` | `/Finance/financialmodelling.json` |
+| `Marketing` | `Marketing` | `/Marketing/digitalmarketing.json` |
+| `Software Development` | `Software%20Development` | `/Software%20Development/nextjs.json` |
+| `Video Editing` | `Video%20Editing` | `/Video%20Editing/premierepro.json` |
+
+## Data Schema & Formatting Standards
+
+* **HLS Video Delivery:** Legacy `tpStreamId` identifiers have been replaced with absolute HLS playback URLs (`videoUrl`).
+* **Consistent JSON Formatting:** All `.json` payloads are pretty-printed with a 4-space indentation for readability and diffing.
+* **Normalized Durations:** `lectureLength` fields follow a consistent `HH:MM:SS` format across all courses and modules.
+* **Dynamic Course Artwork:** `courses.json` maps each course entry to its corresponding `courseimage` asset path.
